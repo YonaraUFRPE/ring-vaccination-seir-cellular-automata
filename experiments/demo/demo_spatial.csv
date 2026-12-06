@@ -1,0 +1,4 @@
+day,pattern,occupied_cells,dimension_boxcount,r_squared,valid_scales,fit_status,boxes_2,boxes_4,boxes_5,boxes_8,boxes_10,boxes_16,boxes_20
+0,frontier,8,0.28137514937021846,0.18838572058131342,7,weak_fit,4,4,4,4,4,1,4
+5,frontier,18,0.5470002234808464,0.46315888405796624,7,weak_fit,9,4,4,4,4,1,4
+10,frontier,26,0.7963608829508967,0.6477414214534206,7,weak_fit,15,6,5,4,4,1,4

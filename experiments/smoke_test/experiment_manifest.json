@@ -1,0 +1,74 @@
+{
+  "base_config": {
+    "grid": {
+      "rows": 20,
+      "cols": 20,
+      "neighborhood": "moore",
+      "periodic_boundary": true
+    },
+    "disease": {
+      "beta": 0.12,
+      "sigma": 0.3333333333333333,
+      "gamma": 0.14285714285714285,
+      "initial_infectious": 8,
+      "initial_exposed": 0,
+      "initial_placement": "central_cluster"
+    },
+    "detection": {
+      "delay_days": 2,
+      "detection_probability": 1.0
+    },
+    "vaccination": {
+      "strategy": "none",
+      "doses_per_day": 40,
+      "max_total_doses": 640,
+      "start_day": 0,
+      "start_after_first_detection": true,
+      "efficacy": 0.85,
+      "protection_delay_days": 7,
+      "ring_radius": 2,
+      "ring_fallback_random": false
+    },
+    "spatial": {
+      "box_sizes": [
+        2,
+        4,
+        5,
+        8,
+        10,
+        16,
+        20
+      ],
+      "min_valid_scales": 4
+    },
+    "days": 20,
+    "seed": 42
+  },
+  "experiment_config": {
+    "detection_delays": [
+      0,
+      5
+    ],
+    "strategies": [
+      "none",
+      "random",
+      "ring"
+    ],
+    "replicates": 2,
+    "base_seed": 20261206,
+    "seed_stride": 1009
+  },
+  "snapshot_days": [
+    0,
+    5,
+    10,
+    15,
+    20
+  ],
+  "spatial_patterns": [
+    "frontier",
+    "active"
+  ],
+  "total_simulations": 12,
+  "note": "Synthetic SEIR simulations; not calibrated clinical data."
+}
