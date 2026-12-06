@@ -449,7 +449,6 @@ O registro retrospectivo e resumido das solicitações de apoio está disponíve
 
 **[ai_prompts_log.md](ai_prompts_log.md)**
 
-Esse documento organiza as etapas de utilização de IA, sem constituir uma transcrição literal integral das interações.
 
 ---
 
