@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Ambientes locais
+.venv/
+venv/
+env/
+
+# Jupyter e editores
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Artefatos temporarios e segredos
+*.log
+*.tmp
+*.bak
+.env
+.env.*
+!.env.example
+
+# PDFs LaTeX intermediarios
+article/latex/*.aux
+article/latex/*.log
+article/latex/*.out
+article/latex/*.bbl
+article/latex/*.blg
+article/latex/*.synctex.gz
+
+# Resultados de experimentos e figuras finais NAO estao ignorados.
